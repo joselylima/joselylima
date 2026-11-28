@@ -1,119 +1,127 @@
 # Olá, eu sou a Josely 👋
 
-### 🎓 Estudante de Engenharia de Software
-**Python • SQL • Backend • Automação • Inteligência Artificial**
+🎓 **Acadêmica de Engenharia de Software e Marketing Digital**
 
-Sou estudante de Engenharia de Software e estou construindo minha experiência por meio da graduação, estudos técnicos, laboratórios e projetos práticos.
+**Dados & Analytics | Python • SQL • IA • Automações**
 
-Tenho interesse em compreender o desenvolvimento de software de forma ampla: desde a análise de um problema e prototipação da solução até sua arquitetura, lógica de negócio, APIs, banco de dados, automações e integração com inteligência artificial.
+Sou estudante de Engenharia de Software e Marketing Digital na Estácio, construindo minha trajetória profissional por meio da formação acadêmica, estudos técnicos, laboratórios e projetos práticos.
 
-Atualmente, estou fortalecendo minha base em **programação, banco de dados, backend e Engenharia de Software**, enquanto inicio novos projetos envolvendo **automações, agentes e aplicações com IA**.
+Tenho interesse em compreender o desenvolvimento de soluções digitais desde a identificação de problemas e necessidades dos usuários até a programação, modelagem de dados, integração de sistemas e análise de resultados.
 
----
+Com a segunda graduação em Marketing Digital, estou ampliando minha visão sobre comportamento do consumidor, estratégias digitais, métricas e negócios, buscando conectar esses conhecimentos à tecnologia.
 
 ## 🧭 Áreas em desenvolvimento
 
 - Engenharia de Software
-- Python
-- SQL e Banco de Dados
-- Backend e APIs REST
-- Automação
-- Inteligência Artificial aplicada
-- Agentes de IA
-- Arquitetura de Software
-- Análise e prototipação de produtos
-
----
+- Python e Lógica de Programação
+- SQL, Modelagem e Banco de Dados
+- Dados & Analytics
+- Big Data e Processamento de Dados
+- Desenvolvimento Back-end e APIs REST
+- Inteligência Artificial e Automações
+- UX/UI e Produtos Digitais
 
 ## 🛠️ Tecnologias e ferramentas
 
-### Linguagens
-`Python` `C#` `Java` `SQL`
+**Programação:** Python • SQL
 
-### Backend e dados
-`FastAPI` `REST APIs` `PostgreSQL`
+**Banco de Dados:** SQLite • PostgreSQL • Fundamentos de NoSQL
 
-### Engenharia e desenvolvimento
-`Git` `GitHub` `VS Code`
+**Back-end e integrações:** FastAPI • APIs REST
 
-### Conhecimentos complementares
-`UX/UI` `Prototipação` `Cloud Computing`
+**Desenvolvimento:** Git • GitHub • VS Code
 
-> Algumas dessas tecnologias fazem parte da minha formação e estão em diferentes níveis de aprendizado e prática.
+**Dados:** Pandas • Fundamentos de Big Data e Apache Spark
 
----
+**Conhecimentos complementares:** UX/UI • Figma • Prototipação • Marketing Digital • Inteligência Artificial
+
+As tecnologias apresentadas estão em diferentes níveis de estudo e aplicação prática.
 
 ## 🧪 Projetos e estudos
 
-### 📱 JourneyPro
-Case de UX/UI para um aplicativo mobile voltado à organização de projetos e do aprendizado em tecnologia.
-
-O projeto explora **análise do problema, persona, arquitetura da informação, jornada do usuário, wireframes, prototipação e acessibilidade**.
-
-**Status:** case de estudo com possibilidade de evolução futura para aplicação mobile.
-
----
-
 ### 🌷 Mãe Leve Planner
-Case de produto e UX/UI voltado à organização da rotina de mães, considerando tarefas, autocuidado e experiência do usuário.
 
-O projeto trabalha **jornada do usuário, organização de informações, wireframes e prototipação mobile**.
+Projeto de produto digital voltado à organização da rotina materna.
 
-**Status:** case de estudo com possibilidade de evolução futura como produto de software.
+Desenvolvido a partir de estudos em UX/UI, incluindo briefing, wireframes, Design System, prototipação no Figma e evolução para um aplicativo Android funcional em Flutter.
 
----
+O projeto contempla navegação, persistência local e recursos de acessibilidade.
+
+### 📱 JourneyPro
+
+Case de UX/UI de um aplicativo para organização de projetos e aprendizado em tecnologia.
+
+Abrange análise do problema, definição de persona, arquitetura da informação, jornada do usuário, wireframes, prototipação e acessibilidade.
+
+### 💻 DevProof
+
+Protótipo desenvolvido com Python, FastAPI, SQLite, React e TypeScript.
+
+Explora integração com GitHub, APIs, assinaturas digitais e registro de informações na Solana devnet.
+
+O projeto representa uma experiência prática com integração de sistemas e resolução de problemas técnicos.
 
 ### 🧮 Calculadora de GPA
-Projeto desenvolvido em **C# e .NET 8** para praticar fundamentos de programação, variáveis, tipos de dados, operações e lógica.
 
----
+Projeto anterior desenvolvido em C# e .NET 8 para praticar lógica de programação e fundamentos da linguagem.
 
-### 🔧 Laboratórios
-Também utilizo este GitHub para registrar exercícios e laboratórios relacionados a:
+Mantido como parte do histórico da minha evolução técnica.
 
-- Git e GitHub
-- Programação
-- Engenharia de Software
-- Backend
-- Banco de Dados
+### 🔧 Laboratórios acadêmicos
 
----
+Registro exercícios e atividades relacionados a:
 
-## 🤖 Próxima fase
+- Lógica e estruturas de dados
+- Programação com Python
+- Banco de Dados e SQL
+- Modelagem de Dados e NoSQL
+- Desenvolvimento de Software
+- APIs e Integrações
+- Fundamentos de Big Data
 
-Estou iniciando uma nova etapa de projetos práticos voltados para:
+## 📊 Próxima fase: Dados, Automações e IA
 
-**Automação → Integrações → Inteligência Artificial → Agentes de IA**
+Meu direcionamento atual é aprofundar os conhecimentos em Python, SQL e análise de dados, conectando Engenharia de Software e Marketing Digital.
 
-A proposta é aplicar esses recursos dentro da Engenharia de Software, conectando-os progressivamente a **APIs, bancos de dados, arquitetura de software e aplicações reais**.
+Os próximos projetos terão foco em:
 
-Os novos projetos serão adicionados ao GitHub conforme forem desenvolvidos e documentados.
+- Tratamento e análise de dados com Python
+- Consultas SQL e organização de informações
+- Métricas e indicadores de marketing
+- Automação de processos e relatórios
+- Integração de sistemas por APIs
+- Inteligência Artificial aplicada a negócios e produtos digitais
 
----
+Os projetos serão publicados conforme forem desenvolvidos, testados e documentados.
 
-## 📚 Atualmente estudando
+## 📚 Formação e aperfeiçoamento
 
-- Engenharia de Software
-- Banco de Dados
-- SQL e PostgreSQL
-- Python
-- Backend e APIs
-- Automação
-- Inteligência Artificial aplicada ao desenvolvimento
-- Arquitetura de Software
+**Graduações — Estácio**
 
----
+- Bacharelado em Engenharia de Software — Em andamento
+- Curso Superior de Tecnologia em Marketing Digital — Em andamento
+
+**Formações complementares — DIO**
+
+- Python Fundamentals — Concluída
+- UX Designer — Concluída
+- Fundamentos da IA Moderna — Concluída
+- Python Backend Developer — Em desenvolvimento
+- Santander AI Data Marketing Creator — Em desenvolvimento
+- AI Social Media Creator — Em desenvolvimento
+
+**Certificação complementar**
+
+- AI Foundations — OpenAI Academy
 
 ## 🎯 Objetivo profissional
 
-Busco oportunidades de **estágio em Engenharia de Software, Desenvolvimento de Software ou Tecnologia**, além de oportunidades iniciais em desenvolvimento Backend.
+Busco oportunidades de estágio em Engenharia de Software, Desenvolvimento de Software, Dados, Business Intelligence (BI), Marketing Analytics e áreas relacionadas à tecnologia.
 
-Meu objetivo é adquirir experiência em projetos reais, fortalecer minha base de Engenharia de Software e evoluir tecnicamente por meio da prática.
-
----
+Meu objetivo é aplicar conhecimentos técnicos e analíticos em projetos reais, contribuir para a resolução de problemas e desenvolver soluções digitais que conectem tecnologia, usuários e necessidades de negócios.
 
 ## 📫 Contato
 
-**LinkedIn:** [linkedin.com/in/joselysilvadev](https://www.linkedin.com/in/joselysilvadev)
+**LinkedIn:** linkedin.com/in/joselylima
 
-**E-mail:** [joselysilva.dev@gmail.com](mailto:joselysilva.dev@gmail.com)
+**E-mail profissional:** hello.joselylima@gmail.com

@@ -1,46 +1,41 @@
 # Olá, eu sou a Josely 👋
 
-🎓 **Acadêmica de Engenharia de Software e Marketing Digital**
+🎓 **Acadêmica de Engenharia de Software e Marketing Digital | Estácio**
 
 **Dados & Analytics | Python • SQL • IA • Automações**
 
-Sou estudante da Estácio, com foco no desenvolvimento de soluções digitais que conectam tecnologia, dados e negócios.
-
-Desenvolvo meus conhecimentos por meio de projetos práticos, explorando programação, banco de dados, APIs, inteligência artificial e análise de dados.
+Estou construindo minha trajetória em tecnologia por meio de estudos e projetos práticos, conectando desenvolvimento de software, análise de dados e negócios digitais.
 
 ## 🛠️ Tecnologias e conhecimentos
 
-**Programação:** Python • SQL
-
-**Back-end:** FastAPI • APIs REST
-
-**Banco de Dados:** SQLite • PostgreSQL • NoSQL (fundamentos)
-
-**Ferramentas:** Git • GitHub • VS Code
-
-**Áreas complementares:** Dados & Analytics • UX/UI • Marketing Digital • IA • Automações
+- **Programação:** Python • SQL
+- **Back-end:** FastAPI • APIs REST
+- **Banco de Dados:** SQLite • PostgreSQL • NoSQL (fundamentos)
+- **Ferramentas:** Git • GitHub • VS Code
+- **Áreas complementares:** Dados & Analytics • UX/UI • Inteligência Artificial • Marketing Digital
 
 ## 💻 Projetos
 
-**Mãe Leve Planner**
+**🌷 Mãe Leve Planner**
 
-Aplicativo voltado à organização da rotina materna, desenvolvido com foco em UX/UI, acessibilidade e experiência do usuário.
+Aplicativo de organização da rotina materna, com foco em UX/UI, acessibilidade e desenvolvimento mobile com Flutter.
 
-**DevProof**
+**🔧 DevProof**
 
-Protótipo de integração entre GitHub, APIs e registro de informações, utilizando Python, FastAPI e SQLite.
+Protótipo desenvolvido com Python, FastAPI e SQLite, explorando APIs, integração com GitHub e registro de informações.
 
-**JourneyPro**
+**📱 JourneyPro**
 
-Estudo de caso de UX/UI voltado à organização de projetos e aprendizado em tecnologia.
+Estudo de caso de UX/UI envolvendo pesquisa, experiência do usuário, wireframes e prototipação.
 
-## 📚 Formação
+## 📚 Formação e certificações
 
-- Engenharia de Software — Estácio
-- Marketing Digital — Estácio
-- Python Fundamentals — DIO (concluída)
-- UX Designer — DIO (concluída)
-- Fundamentos da IA Moderna — DIO (concluída)
+- Engenharia de Software — Estácio | Em andamento
+- Marketing Digital — Estácio | Em andamento
+- Python Fundamentals — DIO
+- UX Designer — DIO
+- Fundamentos da IA Moderna — DIO
+- AI Foundations — OpenAI Academy
 
 ## 🎯 Objetivo profissional
 
@@ -48,6 +43,8 @@ Busco oportunidades de estágio em Engenharia de Software, Dados & Analytics e �
 
 ## 📫 Contato
 
-**LinkedIn:** [Josely Lima](https://www.linkedin.com/in/joselysilvadev/)
+- **LinkedIn:** [Josely Lima](https://www.linkedin.com/in/joselysilvadev/)
+- **Instagram:** [@byjoselylima](https://www.instagram.com/byjoselylima/)
+- **E-mail:** hello.joselylima@gmail.com
 
-**E-mail:** hello.joselylima@gmail.com
+**Voluntária na Tech Sisters** — Comunidade de mulheres na tecnologia.

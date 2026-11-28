@@ -61,12 +61,6 @@ Explora integração com GitHub, APIs, assinaturas digitais e registro de inform
 
 O projeto representa uma experiência prática com integração de sistemas e resolução de problemas técnicos.
 
-### 🧮 Calculadora de GPA
-
-Projeto anterior desenvolvido em C# e .NET 8 para praticar lógica de programação e fundamentos da linguagem.
-
-Mantido como parte do histórico da minha evolução técnica.
-
 ### 🔧 Laboratórios acadêmicos
 
 Registro exercícios e atividades relacionados a:

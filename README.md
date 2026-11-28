@@ -4,118 +4,50 @@
 
 **Dados & Analytics | Python • SQL • IA • Automações**
 
-Sou estudante de Engenharia de Software e Marketing Digital na Estácio, construindo minha trajetória profissional por meio da formação acadêmica, estudos técnicos, laboratórios e projetos práticos.
+Sou estudante da Estácio, com foco no desenvolvimento de soluções digitais que conectam tecnologia, dados e negócios.
 
-Tenho interesse em compreender o desenvolvimento de soluções digitais desde a identificação de problemas e necessidades dos usuários até a programação, modelagem de dados, integração de sistemas e análise de resultados.
+Desenvolvo meus conhecimentos por meio de projetos práticos, explorando programação, banco de dados, APIs, inteligência artificial e análise de dados.
 
-Com a segunda graduação em Marketing Digital, estou ampliando minha visão sobre comportamento do consumidor, estratégias digitais, métricas e negócios, buscando conectar esses conhecimentos à tecnologia.
-
-## 🧭 Áreas em desenvolvimento
-
-- Engenharia de Software
-- Python e Lógica de Programação
-- SQL, Modelagem e Banco de Dados
-- Dados & Analytics
-- Big Data e Processamento de Dados
-- Desenvolvimento Back-end e APIs REST
-- Inteligência Artificial e Automações
-- UX/UI e Produtos Digitais
-
-## 🛠️ Tecnologias e ferramentas
+## 🛠️ Tecnologias e conhecimentos
 
 **Programação:** Python • SQL
 
-**Banco de Dados:** SQLite • PostgreSQL • Fundamentos de NoSQL
+**Back-end:** FastAPI • APIs REST
 
-**Back-end e integrações:** FastAPI • APIs REST
+**Banco de Dados:** SQLite • PostgreSQL • NoSQL (fundamentos)
 
-**Desenvolvimento:** Git • GitHub • VS Code
+**Ferramentas:** Git • GitHub • VS Code
 
-**Dados:** Pandas • Fundamentos de Big Data e Apache Spark
+**Áreas complementares:** Dados & Analytics • UX/UI • Marketing Digital • IA • Automações
 
-**Conhecimentos complementares:** UX/UI • Figma • Prototipação • Marketing Digital • Inteligência Artificial
+## 💻 Projetos
 
-As tecnologias apresentadas estão em diferentes níveis de estudo e aplicação prática.
+**Mãe Leve Planner**
 
-## 🧪 Projetos e estudos
+Aplicativo voltado à organização da rotina materna, desenvolvido com foco em UX/UI, acessibilidade e experiência do usuário.
 
-### 🌷 Mãe Leve Planner
+**DevProof**
 
-Projeto de produto digital voltado à organização da rotina materna.
+Protótipo de integração entre GitHub, APIs e registro de informações, utilizando Python, FastAPI e SQLite.
 
-Desenvolvido a partir de estudos em UX/UI, incluindo briefing, wireframes, Design System, prototipação no Figma e evolução para um aplicativo Android funcional em Flutter.
+**JourneyPro**
 
-O projeto contempla navegação, persistência local e recursos de acessibilidade.
+Estudo de caso de UX/UI voltado à organização de projetos e aprendizado em tecnologia.
 
-### 📱 JourneyPro
+## 📚 Formação
 
-Case de UX/UI de um aplicativo para organização de projetos e aprendizado em tecnologia.
-
-Abrange análise do problema, definição de persona, arquitetura da informação, jornada do usuário, wireframes, prototipação e acessibilidade.
-
-### 💻 DevProof
-
-Protótipo desenvolvido com Python, FastAPI, SQLite, React e TypeScript.
-
-Explora integração com GitHub, APIs, assinaturas digitais e registro de informações na Solana devnet.
-
-O projeto representa uma experiência prática com integração de sistemas e resolução de problemas técnicos.
-
-### 🔧 Laboratórios acadêmicos
-
-Registro exercícios e atividades relacionados a:
-
-- Lógica e estruturas de dados
-- Programação com Python
-- Banco de Dados e SQL
-- Modelagem de Dados e NoSQL
-- Desenvolvimento de Software
-- APIs e Integrações
-- Fundamentos de Big Data
-
-## 📊 Próxima fase: Dados, Automações e IA
-
-Meu direcionamento atual é aprofundar os conhecimentos em Python, SQL e análise de dados, conectando Engenharia de Software e Marketing Digital.
-
-Os próximos projetos terão foco em:
-
-- Tratamento e análise de dados com Python
-- Consultas SQL e organização de informações
-- Métricas e indicadores de marketing
-- Automação de processos e relatórios
-- Integração de sistemas por APIs
-- Inteligência Artificial aplicada a negócios e produtos digitais
-
-Os projetos serão publicados conforme forem desenvolvidos, testados e documentados.
-
-## 📚 Formação e aperfeiçoamento
-
-**Graduações — Estácio**
-
-- Bacharelado em Engenharia de Software — Em andamento
-- Curso Superior de Tecnologia em Marketing Digital — Em andamento
-
-**Formações complementares — DIO**
-
-- Python Fundamentals — Concluída
-- UX Designer — Concluída
-- Fundamentos da IA Moderna — Concluída
-- Python Backend Developer — Em desenvolvimento
-- Santander AI Data Marketing Creator — Em desenvolvimento
-- AI Social Media Creator — Em desenvolvimento
-
-**Certificação complementar**
-
-- AI Foundations — OpenAI Academy
+- Engenharia de Software — Estácio
+- Marketing Digital — Estácio
+- Python Fundamentals — DIO (concluída)
+- UX Designer — DIO (concluída)
+- Fundamentos da IA Moderna — DIO (concluída)
 
 ## 🎯 Objetivo profissional
 
-Busco oportunidades de estágio em Engenharia de Software, Desenvolvimento de Software, Dados, Business Intelligence (BI), Marketing Analytics e áreas relacionadas à tecnologia.
-
-Meu objetivo é aplicar conhecimentos técnicos e analíticos em projetos reais, contribuir para a resolução de problemas e desenvolver soluções digitais que conectem tecnologia, usuários e necessidades de negócios.
+Busco oportunidades de estágio em Engenharia de Software, Dados & Analytics e áreas que conectem tecnologia, automações e negócios digitais.
 
 ## 📫 Contato
 
-**LinkedIn:** linkedin.com/in/joselylima
+**LinkedIn:** [Josely Lima](https://www.linkedin.com/in/joselysilvadev/)
 
-**E-mail profissional:** hello.joselylima@gmail.com
+**E-mail:** hello.joselylima@gmail.com

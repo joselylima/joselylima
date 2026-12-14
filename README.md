@@ -1,50 +1,62 @@
-# Olá, eu sou a Josely 👋
 
-🎓 **Acadêmica de Engenharia de Software e Marketing Digital | Estácio**
+# Olá, eu sou Josely Lima.
 
-**Dados & Analytics | Python • SQL • IA • Automações**
+Acadêmica de Engenharia de Software e Marketing Digital na Estácio, com formação complementar em UX/UI Design.
 
-Estou construindo minha trajetória em tecnologia por meio de estudos e projetos práticos, conectando desenvolvimento de software, análise de dados e negócios digitais.
+Tenho direcionado minha formação para o desenvolvimento de interfaces, experiência do usuário e soluções digitais, conectando tecnologia, design e negócios.
 
-## 🛠️ Tecnologias e conhecimentos
+## Áreas de interesse
 
-- **Programação:** Python • SQL
-- **Back-end:** FastAPI • APIs REST
-- **Banco de Dados:** SQLite • PostgreSQL • NoSQL (fundamentos)
-- **Ferramentas:** Git • GitHub • VS Code
-- **Áreas complementares:** Dados & Analytics • UX/UI • Inteligência Artificial • Marketing Digital
+- Desenvolvimento Front-end
+- UX/UI Design
+- Design de Produtos Digitais
+- Marketing Digital
+- Inteligência Artificial e Automações
 
-## 💻 Projetos
+## Tecnologias e competências
 
-**🌷 Mãe Leve Planner**
+**Front-end**  
+HTML5 · CSS3 · JavaScript
 
-Aplicativo de organização da rotina materna, com foco em UX/UI, acessibilidade e desenvolvimento mobile com Flutter.
+**UX/UI Design**  
+Figma · Wireframes · Prototipação · Design System · Usabilidade · Acessibilidade
 
-**🔧 DevProof**
+**Programação e dados**  
+Python · SQL · APIs REST · Banco de Dados
 
-Protótipo desenvolvido com Python, FastAPI e SQLite, explorando APIs, integração com GitHub e registro de informações.
+**Ferramentas**  
+Git · GitHub · VS Code · Canva
 
-**📱 JourneyPro**
+## Formação acadêmica
 
-Estudo de caso de UX/UI envolvendo pesquisa, experiência do usuário, wireframes e prototipação.
+- Bacharelado em Engenharia de Software — Estácio
+- Tecnólogo em Marketing Digital — Estácio
 
-## 📚 Formação e certificações
+## Certificações
 
-- Engenharia de Software — Estácio | Em andamento
-- Marketing Digital — Estácio | Em andamento
-- Python Fundamentals — DIO
-- UX Designer — DIO
+- Formação UX Designer — DIO
+- Design Mobile e Prototipagem — DIO
+- Formação Python Fundamentals — DIO
 - Fundamentos da IA Moderna — DIO
 - AI Foundations — OpenAI Academy
+- Oratória — Sólides
 
-## 🎯 Objetivo profissional
+## Idiomas
 
-Busco oportunidades de estágio em Engenharia de Software, Dados & Analytics e áreas que conectem tecnologia, automações e negócios digitais.
+- Português — Nativo
+- Inglês — Básico, em desenvolvimento
+- Espanhol — Em desenvolvimento
 
-## 📫 Contato
+## Objetivo profissional
 
-- **LinkedIn:** [Josely Lima](https://www.linkedin.com/in/joselysilvadev/)
-- **Instagram:** [@byjoselylima](https://www.instagram.com/byjoselylima/)
-- **E-mail:** hello.joselylima@gmail.com
+Busco oportunidades de estágio e posições iniciais em Front-end, UX/UI Design, Engenharia de Software e Marketing Digital.
 
-**Voluntária na Tech Sisters** — Comunidade de mulheres na tecnologia.
+## Conecte-se comigo
+
+- [LinkedIn](https://www.linkedin.com/in/joselylima)
+- [Instagram](https://www.instagram.com/byjoselylima)
+- [E-mail](mailto:hello.joselylima@gmail.com)
+
+---
+
+Tecnologia, criatividade e experiências digitais.
